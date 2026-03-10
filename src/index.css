@@ -137,3 +137,27 @@ All colors MUST be HSL.
     transform: translateX(100%) rotate(30deg);
   }
 }
+
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+  animation-delay: 4s;
+}
+
+.transition-delay-200 {
+  transition-delay: 200ms;
+}
+
+.transition-delay-300 {
+  transition-delay: 300ms;
+}
+
+.transition-delay-500 {
+  transition-delay: 500ms;
+}
+
+html {
+  scroll-behavior: smooth;
+}

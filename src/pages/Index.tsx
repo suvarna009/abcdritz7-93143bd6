@@ -2,6 +2,7 @@ import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
 import { Background3D } from "@/components/Background3D";
 import { CustomCursor } from "@/components/CustomCursor";
+import ProgramsOfferedSection from "@/components/ProgramsOfferedSection";
 
 const Index = () => {
   return (
@@ -11,6 +12,7 @@ const Index = () => {
       <Navbar />
       <main>
         <Hero />
+        <ProgramsOfferedSection />
       </main>
     </div>
   );
